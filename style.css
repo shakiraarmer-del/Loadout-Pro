@@ -1,0 +1,87 @@
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  margin: 0;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+h2 {
+  margin-top: 10px;
+}
+
+.panel {
+  margin: 20px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin: 5px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  background: #2d7dff;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* list layout */
+#list {
+  list-style: none;
+  padding: 0;
+}
+
+/* base card */
+.card {
+  background: #222;
+  margin: 10px auto;
+  padding: 10px;
+  width: 220px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* rarity styles */
+.common {
+  border: 1px solid #666;
+}
+
+.rare {
+  border: 1px solid #2d7dff;
+  box-shadow: 0 0 6px #2d7dff;
+}
+
+.epic {
+  border: 1px solid #b84dff;
+  box-shadow: 0 0 6px #b84dff;
+}
+
+.legendary {
+  border: 1px solid #ffb300;
+  box-shadow: 0 0 8px #ffb300;
+}
+
+/* score / tier display */
+#list p {
+  margin: 5px;
+  opacity: 0.9;
+}

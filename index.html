@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Loadout Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎮 Loadout Pro</h1>
+
+  <div class="panel">
+    <select id="weapon">
+      <option>Shotgun</option>
+      <option>AR</option>
+      <option>Sniper</option>
+      <option>SMG</option>
+      <option>Pistol</option>
+    </select>
+
+    <button onclick="addItem()">Add</button>
+    <button onclick="clearLoadout()">Clear</button>
+    <button onclick="randomLoadout()">Generate</button>
+    <button onclick="shareLoadout()">Share</button>
+  </div>
+
+  <h2>Your Loadout</h2>
+
+  <ul id="list"></ul>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
